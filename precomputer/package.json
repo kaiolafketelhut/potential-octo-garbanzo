@@ -20,7 +20,7 @@
     "format": "oxfmt --ignore-path=.oxfmtignore ."
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "3.1180.0",
+    "@aws-sdk/client-s3": "3.1182.0",
     "@aws-sdk/core": "3.981.2",
     "@napi-rs/canvas": "1.2.1",
     "@supercharge/promise-pool": "3.3.0",
@@ -35,7 +35,7 @@
     "micromark-extension-frontmatter": "2.0.0",
     "micromark-extension-gfm": "3.0.0",
     "sanitize-html": "2.18.2",
-    "satori": "0.63.2",
+    "satori": "0.64.2",
     "satori-html": "0.3.2",
     "sharp": "0.35.6",
     "sitemap": "10.0.0",
@@ -50,7 +50,7 @@
     "@types/node": "26.6.11",
     "@types/sanitize-html": "2.16.2",
     "fastify": "5.12.8",
-    "oxfmt": "0.80.0",
+    "oxfmt": "0.81.0",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
   }
