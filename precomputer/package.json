@@ -35,7 +35,7 @@
     "micromark-extension-frontmatter": "2.0.0",
     "micromark-extension-gfm": "3.0.0",
     "sanitize-html": "2.18.2",
-    "satori": "0.64.3",
+    "satori": "0.65.0",
     "satori-html": "0.3.2",
     "sharp": "0.35.6",
     "sitemap": "10.0.0",
