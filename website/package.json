@@ -55,7 +55,7 @@
     "@tailwindcss/vite": "4.3.5",
     "@vueuse/core": "15.1.0",
     "commander": "15.1.0",
-    "core-js": "3.51.0",
+    "core-js": "3.52.0",
     "es-toolkit": "1.54.0",
     "luxon": "3.7.2",
     "micromark": "4.0.3",
