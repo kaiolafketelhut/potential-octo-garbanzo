@@ -16,7 +16,7 @@
   "dependencies": {
     "itty-router": "5.0.24",
     "luxon": "3.7.2",
-    "miniflare": "5.20261216.0",
+    "miniflare": "5.20261217.0",
     "typescript": "7.1.2",
     "vitest": "5.1.2",
     "zod": "4.6.7"
@@ -27,6 +27,6 @@
     "@types/node": "26.6.12",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
-    "wrangler": "4.176.0"
+    "wrangler": "4.176.1"
   }
 }
