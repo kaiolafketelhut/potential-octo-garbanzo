@@ -20,7 +20,7 @@
     "format": "oxfmt --ignore-path=.oxfmtignore ."
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "3.1194.0",
+    "@aws-sdk/client-s3": "3.1195.0",
     "@aws-sdk/core": "3.982.2",
     "@napi-rs/canvas": "1.2.1",
     "@supercharge/promise-pool": "3.3.0",
@@ -50,7 +50,7 @@
     "@types/node": "26.6.12",
     "@types/sanitize-html": "2.16.2",
     "fastify": "5.12.10",
-    "oxfmt": "0.83.0",
+    "oxfmt": "0.84.0",
     "typescript": "7.1.2",
     "vitest": "5.1.2"
   }
